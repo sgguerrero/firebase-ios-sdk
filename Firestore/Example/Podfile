@@ -131,7 +131,7 @@ end
 
 if is_platform(:osx)
   target 'Firestore_Example_macOS' do
-    platform :osx, '10.15'
+    platform :osx, '11.0'
 
     configure_local_pods()
 
